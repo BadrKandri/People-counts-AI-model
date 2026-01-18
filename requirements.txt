@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+torch
+ultralytics
+Pillow
+numpy
+matplotlib
+sahi
+python-multipart
+opencv-python-headless
+pandas
